@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5EFE1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:id="@+id/titleContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="8dp"
+                android:src="@drawable/ic_logo"
+                app:tint="@color/orange_500" />
+
+            <TextView
+                android:id="@+id/titleTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cookr"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="@color/gray_500" />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/searchButton"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/ic_search"
+                app:tint="@color/gray_500" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/shareTopButton"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_share"
+                app:tint="@color/gray_500" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Orange Chicken"
+            android:textColor="#C75D2C"
+            android:textSize="24sp"
+            android:layout_marginBottom="24dp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/recipe_card_bg"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ingredients 🥕"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#F3E9DC"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="For the Chicken:\n• 450g boneless skin-on chicken thighs\n• 1 tbsp soy sauce\n• 1 tbsp sake\n• 1 tsp fresh ginger, grated\n• ½ cup potato starch\n• Vegetable oil for frying\n\nFor the Orange Sauce:\n• ¾ cup orange juice\n• ⅓ cup orange marmalade\n• ½ tbsp orange zest\n• ½ tsp potato starch\n• ½ tsp salt"
+                android:textColor="#F3E9DC"
+                android:lineSpacingExtra="6dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/recipe_card_bg"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Procedure 🥕"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#F3E9DC"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Marinate: Cut chicken into 1.5-inch pieces and mix with soy sauce, sake, and ginger.\n\n2. Coat: Dust the chicken pieces evenly with potato starch in a shallow bowl.\n\n3. Fry: Heat oil to 340°F (170°C) and fry chicken until golden and crispy.\n\n4. Sauce: Whisk orange juice, marmalade, zest, starch, and salt in a skillet; bring to a boil.\n\n5. Toss: Add the fried chicken to the skillet and toss quickly until fully glazed."
+                android:textColor="#F3E9DC"
+                android:lineSpacingExtra="4dp"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
